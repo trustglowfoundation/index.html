@@ -1,0 +1,752 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <!-- Basic Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trust Glow Foundation | Empowering Lives, Spreading Hope - NGO in Varanasi</title>
+    <meta name="description" content="Trust Glow Foundation is a registered Non-Governmental Organization (NGO) in Varanasi City, Uttar Pradesh, India dedicated to Education, Hunger Relief, Healthcare, and Women Empowerment.">
+    <meta name="keywords" content="Trust Glow Foundation, NGO Varanasi, Charity India, Hunger Relief, Child Education, Healthcare Camps, Women Empowerment, Volunteer Varanasi, Donate NGO">
+    <meta name="author" content="Trust Glow Foundation">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph Meta Tags for Social Media & Google SEO -->
+    <meta property="og:title" content="Trust Glow Foundation | Empowering Lives, Spreading Hope">
+    <meta property="og:description" content="Join our mission to serve underprivileged children and families in Varanasi & beyond. 100% ground work and complete transparency.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.trustglowfoundation.org">
+    <meta property="og:site_name" content="Trust Glow Foundation">
+    <meta property="og:image" content="https://placehold.co/1200x630/1e4d6b/d49a3a?text=Trust+Glow+Foundation">
+
+    <!-- Google Fonts: Inter & Playfair Display for warm, trustworthy typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            teal: '#1e4d6b',
+                            tealDark: '#14354a',
+                            tealLight: '#2a668c',
+                            gold: '#d49a3a',
+                            goldLight: '#e6b560',
+                            goldDark: '#b37e26',
+                            cream: '#faf8f4',
+                            warmWhite: '#fdfcfa'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Styles for Smooth Animations & Glassmorphism -->
+    <style>
+        .hero-pattern {
+            background-color: #1e4d6b;
+            background-image: radial-gradient(rgba(212, 154, 58, 0.14) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 25px -5px rgba(30, 77, 107, 0.12), 0 10px 10px -5px rgba(30, 77, 107, 0.06);
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #faf8f4;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1e4d6b;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #d49a3a;
+        }
+    </style>
+
+    <!-- Structured Data (JSON-LD) for Google Rich Results -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "NGO",
+      "name": "Trust Glow Foundation",
+      "url": "https://www.trustglowfoundation.org",
+      "description": "Empowering Lives, Spreading Hope - Registered Non-Governmental Organization serving Varanasi City, Uttar Pradesh.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Varanasi",
+        "addressRegion": "Uttar Pradesh",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-9559270305",
+        "contactType": "customer service",
+        "email": "trustglowfoundation@gmail.com"
+      }
+    }
+    </script>
+</head>
+<body class="bg-brand-cream text-slate-800 font-sans antialiased overflow-x-hidden">
+
+    <!-- 1. STICKY NAVIGATION BAR -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-brand-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo with Lantern / Hands SVG Theme -->
+                <a href="#home" class="flex items-center space-x-3 group focus:outline-none">
+                    <div class="w-12 h-12 rounded-xl bg-brand-teal flex items-center justify-center shadow-md group-hover:bg-brand-tealDark transition-colors">
+                        <!-- Custom Lantern & Caring Hands SVG -->
+                        <svg class="w-8 h-8" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Rays -->
+                            <path d="M32 6V12M18 12L22 16M46 12L42 16M12 24H18M46 24H52" stroke="#d49a3a" stroke-width="2.5" stroke-linecap="round"/>
+                            <!-- Lantern Flame/Body -->
+                            <path d="M25 22H39L37 36H27L25 22Z" fill="#d49a3a"/>
+                            <path d="M28 19H36M26 39H38" stroke="#faf8f4" stroke-width="2.5" stroke-linecap="round"/>
+                            <circle cx="32" cy="29" r="3" fill="#fff7e6"/>
+                            <!-- Caring Hands -->
+                            <path d="M12 36C12 46 20 54 32 54C26 50 22 44 21 38L16 33C14 31 12 33 12 36Z" fill="#faf8f4"/>
+                            <path d="M52 36C52 46 44 54 32 54C38 50 42 44 43 38L48 33C50 31 52 33 52 36Z" fill="#faf8f4"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-lg sm:text-xl font-bold tracking-tight text-brand-teal leading-none">
+                            TRUST GLOW <span class="text-brand-gold">FOUNDATION</span>
+                        </span>
+                        <span class="text-[11px] font-medium text-slate-500 tracking-wider uppercase mt-0.5">
+                            Registered NGO • Varanasi
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-7">
+                    <a href="#home" class="text-sm font-medium text-slate-700 hover:text-brand-teal transition-colors">Home</a>
+                    <a href="#about" class="text-sm font-medium text-slate-700 hover:text-brand-teal transition-colors">About</a>
+                    <a href="#causes" class="text-sm font-medium text-slate-700 hover:text-brand-teal transition-colors">Our Causes</a>
+                    <a href="#impact" class="text-sm font-medium text-slate-700 hover:text-brand-teal transition-colors">Impact</a>
+                    <a href="#volunteer" class="text-sm font-medium text-slate-700 hover:text-brand-teal transition-colors">Volunteer</a>
+                    <a href="#donate" class="px-5 py-2.5 rounded-full bg-brand-gold hover:bg-brand-goldDark text-white text-sm font-semibold shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
+                        <i class="fa-solid fa-heart mr-1.5"></i> Donate
+                    </a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-brand-teal hover:bg-brand-teal/10 focus:outline-none">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 shadow-lg">
+            <div class="px-4 py-4 space-y-2 flex flex-col">
+                <a href="#home" class="mobile-link px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brand-cream hover:text-brand-teal">Home</a>
+                <a href="#about" class="mobile-link px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brand-cream hover:text-brand-teal">About Us</a>
+                <a href="#causes" class="mobile-link px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brand-cream hover:text-brand-teal">Our Causes</a>
+                <a href="#impact" class="mobile-link px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brand-cream hover:text-brand-teal">Impact</a>
+                <a href="#volunteer" class="mobile-link px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-brand-cream hover:text-brand-teal">Volunteer</a>
+                <a href="#donate" class="mobile-link mt-2 px-4 py-3 rounded-xl text-center bg-brand-gold text-white font-semibold shadow-md">
+                    <i class="fa-solid fa-heart mr-1.5"></i> Donate Now
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION -->
+    <section id="home" class="relative hero-pattern text-white overflow-hidden">
+        <!-- Subtle Ambient Glow -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-brand-gold/20 blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 rounded-full bg-brand-tealLight/30 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-32 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Hero Text Column -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center px-4 py-1.5 rounded-full bg-white/10 border border-brand-gold/40 text-brand-goldLight text-xs sm:text-sm font-medium mb-6 backdrop-blur-sm">
+                        <i class="fa-solid fa-certificate mr-2 text-brand-gold"></i>
+                        Registered Non-Governmental Organization • Varanasi, UP
+                    </div>
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-tight mb-6">
+                        Empowering Lives, <br>
+                        <span class="text-brand-goldLight">Spreading Hope</span>
+                    </h1>
+                    <p class="text-base sm:text-lg text-slate-200 max-w-2xl mx-auto lg:mx-0 mb-9 leading-relaxed">
+                        Together we can make a difference. Trust Glow Foundation works on the ground in Varanasi and beyond to provide quality education, nutritious meals, essential healthcare, and dignified livelihoods to underprivileged communities.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#donate" class="px-8 py-4 rounded-xl bg-brand-gold hover:bg-brand-goldDark text-white font-semibold text-base shadow-lg hover:shadow-brand-gold/30 transition-all flex items-center justify-center">
+                            <i class="fa-solid fa-hand-holding-heart mr-2"></i> Donate Now
+                        </a>
+                        <a href="#volunteer" class="px-8 py-4 rounded-xl bg-white/10 hover:bg-white/20 border border-white/30 text-white font-semibold text-base backdrop-blur-sm transition-all flex items-center justify-center">
+                            <i class="fa-solid fa-users mr-2"></i> Join as Volunteer
+                        </a>
+                    </div>
+                    <!-- Trust Badges -->
+                    <div class="mt-10 pt-8 border-t border-white/15 flex flex-wrap justify-center lg:justify-start gap-x-8 gap-y-3 text-sm text-slate-300">
+                        <span class="flex items-center"><i class="fa-solid fa-check-circle text-brand-gold mr-2"></i> 100% Ground Work</span>
+                        <span class="flex items-center"><i class="fa-solid fa-shield-halved text-brand-gold mr-2"></i> Complete Transparency</span>
+                        <span class="flex items-center"><i class="fa-solid fa-location-dot text-brand-gold mr-2"></i> Varanasi City</span>
+                    </div>
+                </div>
+
+                <!-- Hero Visual Card -->
+                <div class="lg:col-span-5">
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white/15 bg-brand-tealDark">
+                        <img src="https://placehold.co/700x520/14354a/faf8f4?text=Trust+Glow+Foundation%0AServing+Humanity+in+Varanasi" 
+                             onerror="this.src='https://placehold.co/700x520/14354a/d49a3a?text=Trust+Glow+Foundation'"
+                             alt="Trust Glow Foundation volunteers helping children in Varanasi" 
+                             class="w-full h-auto object-cover opacity-90">
+                        <!-- Floating Impact Pill -->
+                        <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-md text-slate-800 p-4 rounded-xl shadow-lg flex items-center justify-between">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-11 h-11 rounded-full bg-brand-gold/20 text-brand-goldDark flex items-center justify-center">
+                                    <i class="fa-solid fa-bowl-food text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Current Drive</p>
+                                    <p class="text-sm font-bold text-brand-teal">Daily Food & Book Distribution</p>
+                                </div>
+                            </div>
+                            <span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-700 text-xs font-bold">Active</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. ABOUT US / MISSION SECTION -->
+    <section id="about" class="py-20 sm:py-24 bg-brand-warmWhite">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <!-- Left Image/Composition -->
+                <div class="relative">
+                    <div class="rounded-2xl overflow-hidden shadow-xl border border-slate-200 bg-white p-2">
+                        <img src="https://placehold.co/650x480/faf8f4/1e4d6b?text=Zero+Show-off%0A100%25+Ground+Work" 
+                             alt="Our Ground Work in Varanasi" 
+                             class="w-full h-auto rounded-xl object-cover">
+                    </div>
+                    <div class="hidden sm:flex items-center space-x-4 bg-brand-teal text-white p-5 rounded-2xl shadow-xl absolute -bottom-6 -right-6 max-w-xs">
+                        <div class="text-3xl font-serif font-bold text-brand-goldLight">100%</div>
+                        <p class="text-xs leading-snug text-slate-100">Every contribution directly reaches underprivileged children and families.</p>
+                    </div>
+                </div>
+
+                <!-- Right Mission Copy -->
+                <div>
+                    <span class="text-brand-goldDark font-semibold text-sm uppercase tracking-widest">Who We Are</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-teal mt-2 mb-6">
+                        A Beacon of Hope Built on Trust & Action
+                    </h2>
+                    <p class="text-slate-600 text-base leading-relaxed mb-5">
+                        <strong>Trust Glow Foundation</strong> is a registered Non-Governmental Organization (NGO) headquartered in <strong>Varanasi City, Uttar Pradesh</strong>. Founded with a simple belief that humanity is the greatest religion, we work directly on the ground with zero show-off—bringing lasting smiles to those who need it most.
+                    </p>
+                    <p class="text-slate-600 text-base leading-relaxed mb-8">
+                        From distributing books to street children near the ghats to organizing free medical checkups and serving warm, nutritious meals to daily-wage families, every initiative is driven by dedicated local volunteers and 100% transparent reporting.
+                    </p>
+
+                    <!-- Core Values Grid -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="flex items-start space-x-3 p-4 rounded-xl bg-brand-cream border border-brand-gold/20">
+                            <i class="fa-solid fa-handshake-angle text-brand-gold text-xl mt-0.5"></i>
+                            <div>
+                                <h3 class="font-bold text-brand-teal text-sm">Ground-Level Action</h3>
+                                <p class="text-xs text-slate-600 mt-1">Direct community engagement across Varanasi and nearby villages.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-3 p-4 rounded-xl bg-brand-cream border border-brand-gold/20">
+                            <i class="fa-solid fa-eye text-brand-gold text-xl mt-0.5"></i>
+                            <div>
+                                <h3 class="font-bold text-brand-teal text-sm">Full Transparency</h3>
+                                <p class="text-xs text-slate-600 mt-1">Clear updates and honest utilization of every rupee donated.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. OUR CORE CAUSES (4 CARDS) -->
+    <section id="causes" class="py-20 sm:py-24 bg-brand-cream border-y border-slate-200/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-brand-goldDark font-semibold text-sm uppercase tracking-widest">What We Do</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-teal mt-2 mb-4">Our Core Causes</h2>
+                <p class="text-slate-600 text-base">
+                    We focus on four foundational pillars that empower individuals and uplift entire families out of poverty.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+                <!-- Card 1: Education -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-slate-100 card-hover flex flex-col">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-teal/10 text-brand-teal flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-book-open-reader text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-teal mb-3">Education</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed flex-grow">
+                        Providing free books, stationery, uniforms, and after-school mentorship so no child is denied a bright future due to financial hardship.
+                    </p>
+                    <a href="#donate" class="mt-6 inline-flex items-center text-sm font-semibold text-brand-goldDark hover:text-brand-teal transition-colors">
+                        Support a Child <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Card 2: Hunger Relief -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-slate-100 card-hover flex flex-col">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-gold/15 text-brand-goldDark flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-utensils text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-teal mb-3">Hunger Relief</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed flex-grow">
+                        Organizing regular food drives and distributing fresh, nutritious meals and ration kits to homeless individuals and needy families.
+                    </p>
+                    <a href="#donate" class="mt-6 inline-flex items-center text-sm font-semibold text-brand-goldDark hover:text-brand-teal transition-colors">
+                        Sponsor Meals <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Card 3: Healthcare -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-slate-100 card-hover flex flex-col">
+                    <div class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-stethoscope text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-teal mb-3">Healthcare</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed flex-grow">
+                        Conducting free medical checkup camps, distributing essential medicines, and spreading awareness on hygiene and preventive care.
+                    </p>
+                    <a href="#donate" class="mt-6 inline-flex items-center text-sm font-semibold text-brand-goldDark hover:text-brand-teal transition-colors">
+                        Fund a Camp <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Card 4: Women Empowerment -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-slate-100 card-hover flex flex-col">
+                    <div class="w-14 h-14 rounded-2xl bg-purple-100 text-purple-700 flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-person-dress text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-teal mb-3">Women Empowerment</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed flex-grow">
+                        Skill development workshops, menstrual hygiene awareness, and self-reliance initiatives to help women lead dignified, independent lives.
+                    </p>
+                    <a href="#donate" class="mt-6 inline-flex items-center text-sm font-semibold text-brand-goldDark hover:text-brand-teal transition-colors">
+                        Empower Women <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. IMPACT COUNTERS SECTION -->
+    <section id="impact" class="py-16 sm:py-20 bg-brand-teal text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#d49a3a_1px,transparent_1px)] [background-size:20px_20px]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold">Our Growing Impact</h2>
+                <p class="text-slate-200 mt-2 text-sm sm:text-base">Every number represents a real life touched through your kindness.</p>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+                <!-- Counter 1 -->
+                <div class="text-center p-6 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/10">
+                    <i class="fa-solid fa-bowl-rice text-3xl text-brand-goldLight mb-3"></i>
+                    <div class="text-3xl sm:text-4xl font-bold font-serif counter" data-target="15000">0</div>
+                    <div class="text-xs sm:text-sm text-slate-200 uppercase tracking-wider mt-1">Meals Served</div>
+                </div>
+                <!-- Counter 2 -->
+                <div class="text-center p-6 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/10">
+                    <i class="fa-solid fa-graduation-cap text-3xl text-brand-goldLight mb-3"></i>
+                    <div class="text-3xl sm:text-4xl font-bold font-serif counter" data-target="1250">0</div>
+                    <div class="text-xs sm:text-sm text-slate-200 uppercase tracking-wider mt-1">Children Educated</div>
+                </div>
+                <!-- Counter 3 -->
+                <div class="text-center p-6 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/10">
+                    <i class="fa-solid fa-kit-medical text-3xl text-brand-goldLight mb-3"></i>
+                    <div class="text-3xl sm:text-4xl font-bold font-serif counter" data-target="85">0</div>
+                    <div class="text-xs sm:text-sm text-slate-200 uppercase tracking-wider mt-1">Medical Camps</div>
+                </div>
+                <!-- Counter 4 -->
+                <div class="text-center p-6 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/10">
+                    <i class="fa-solid fa-people-group text-3xl text-brand-goldLight mb-3"></i>
+                    <div class="text-3xl sm:text-4xl font-bold font-serif counter" data-target="320">0</div>
+                    <div class="text-xs sm:text-sm text-slate-200 uppercase tracking-wider mt-1">Active Volunteers</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6 & 7. VOLUNTEER FORM & DONATE SECTION -->
+    <section class="py-20 sm:py-24 bg-brand-warmWhite">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+
+                <!-- 6. VOLUNTEER & SUPPORT FORM -->
+                <div id="volunteer" class="bg-white rounded-3xl p-7 sm:p-10 shadow-lg border border-slate-100">
+                    <div class="mb-8">
+                        <span class="text-brand-goldDark font-semibold text-xs uppercase tracking-widest">Get Involved</span>
+                        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-brand-teal mt-1">Join as a Volunteer</h2>
+                        <p class="text-slate-600 text-sm mt-2">
+                            Give your time, skills, or voice to brighten someone’s tomorrow. Fill out the form below to join our Varanasi team.
+                        </p>
+                    </div>
+
+                    <form id="volunteer-form" class="space-y-5">
+                        <div>
+                            <label for="vol-name" class="block text-sm font-medium text-slate-700 mb-1.5">Full Name *</label>
+                            <input type="text" id="vol-name" required placeholder="Enter your full name"
+                                   class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-teal focus:border-brand-teal outline-none transition-all text-sm">
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="vol-phone" class="block text-sm font-medium text-slate-700 mb-1.5">Phone / WhatsApp *</label>
+                                <input type="tel" id="vol-phone" required placeholder="+91 9876543210"
+                                       class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-teal focus:border-brand-teal outline-none transition-all text-sm">
+                            </div>
+                            <div>
+                                <label for="vol-email" class="block text-sm font-medium text-slate-700 mb-1.5">Email Address *</label>
+                                <input type="email" id="vol-email" required placeholder="you@example.com"
+                                       class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-teal focus:border-brand-teal outline-none transition-all text-sm">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="vol-help" class="block text-sm font-medium text-slate-700 mb-1.5">How would you like to help? *</label>
+                            <select id="vol-help" required
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-teal focus:border-brand-teal outline-none transition-all text-sm bg-white">
+                                <option value="">Select an option...</option>
+                                <option value="Teaching / Education Drive">Teaching / Education Drive</option>
+                                <option value="Food Distribution Drive">Food Distribution Drive</option>
+                                <option value="Medical & Healthcare Camps">Medical & Healthcare Camps</option>
+                                <option value="Women Empowerment Workshops">Women Empowerment Workshops</option>
+                                <option value="Social Media & Awareness">Social Media & Awareness</option>
+                            </select>
+                        </div>
+
+                        <button type="submit"
+                                class="w-full py-3.5 rounded-xl bg-brand-teal hover:bg-brand-tealDark text-white font-semibold text-base shadow-md transition-all flex items-center justify-center">
+                            <i class="fa-solid fa-paper-plane mr-2"></i> Submit Volunteer Request
+                        </button>
+                    </form>
+                </div>
+
+                <!-- 7. DONATE SECTION -->
+                <div id="donate" class="bg-brand-teal text-white rounded-3xl p-7 sm:p-10 shadow-xl relative overflow-hidden">
+                    <div class="absolute -top-16 -right-16 w-48 h-48 rounded-full bg-brand-gold/20 blur-2xl pointer-events-none"></div>
+
+                    <div class="relative z-10">
+                        <span class="text-brand-goldLight font-semibold text-xs uppercase tracking-widest">Make a Difference</span>
+                        <h2 class="font-serif text-2xl sm:text-3xl font-bold mt-1">Support Our Mission</h2>
+                        <p class="text-slate-200 text-sm mt-2 mb-6">
+                            Your small contribution can feed a hungry child, provide school books, or support a life-saving health camp.
+                        </p>
+
+                        <!-- Preset Amounts -->
+                        <div class="mb-5">
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-3">Select Donation Amount (INR)</label>
+                            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                                <button type="button" data-amount="500" class="donate-preset py-3 rounded-xl bg-white/10 hover:bg-brand-gold border border-white/20 font-bold text-base transition-all">₹500</button>
+                                <button type="button" data-amount="1000" class="donate-preset py-3 rounded-xl bg-brand-gold border border-brand-gold font-bold text-base shadow-md transition-all">₹1,000</button>
+                                <button type="button" data-amount="2500" class="donate-preset py-3 rounded-xl bg-white/10 hover:bg-brand-gold border border-white/20 font-bold text-base transition-all">₹2,500</button>
+                                <button type="button" data-amount="5000" class="donate-preset py-3 rounded-xl bg-white/10 hover:bg-brand-gold border border-white/20 font-bold text-base transition-all">₹5,000</button>
+                            </div>
+                        </div>
+
+                        <!-- Custom Amount -->
+                        <div class="mb-6">
+                            <label for="custom-amount" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Or Enter Custom Amount (₹)</label>
+                            <div class="relative">
+                                <span class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-300 font-bold">₹</span>
+                                <input type="number" id="custom-amount" min="100" value="1000" placeholder="Enter amount"
+                                       class="w-full pl-9 pr-4 py-3.5 rounded-xl bg-white/10 border border-white/25 text-white placeholder-slate-400 font-bold text-lg focus:ring-2 focus:ring-brand-gold outline-none">
+                            </div>
+                        </div>
+
+                        <!-- Impact Preview Text -->
+                        <div id="donation-impact-text" class="p-4 rounded-xl bg-white/10 border border-white/15 text-sm text-brand-goldLight mb-6 flex items-center">
+                            <i class="fa-solid fa-sparkles mr-3 text-lg"></i>
+                            <span>₹1,000 provides nutritious meals for 20 needy individuals.</span>
+                        </div>
+
+                        <button id="donate-submit-btn" type="button"
+                                class="w-full py-4 rounded-xl bg-brand-gold hover:bg-brand-goldDark text-white font-bold text-base shadow-lg transition-all flex items-center justify-center">
+                            <i class="fa-solid fa-lock mr-2"></i> Proceed to Donate Securely
+                        </button>
+
+                        <p class="text-center text-xs text-slate-300 mt-4">
+                            <i class="fa-solid fa-shield-halved mr-1 text-brand-goldLight"></i> Simulated demo checkout • 100% transparent NGO initiative
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. FOOTER -->
+    <footer class="bg-brand-tealDark text-slate-200 pt-16 pb-8 border-t-4 border-brand-gold">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+                <!-- Col 1: Brand -->
+                <div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-2">
+                        TRUST GLOW <span class="text-brand-goldLight">FOUNDATION</span>
+                    </h3>
+                    <p class="text-xs uppercase tracking-widest text-brand-gold mb-4">Registered NGO</p>
+                    <p class="text-sm text-slate-300 leading-relaxed mb-5">
+                        Empowering Lives, Spreading Hope. Dedicated to education, hunger relief, healthcare, and women empowerment in Varanasi City and beyond.
+                    </p>
+                    <div class="flex space-x-3">
+                        <a href="#" aria-label="Facebook" class="w-9 h-9 rounded-full bg-white/10 hover:bg-brand-gold flex items-center justify-center transition-colors">
+                            <i class="fa-brands fa-facebook-f text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="Instagram" class="w-9 h-9 rounded-full bg-white/10 hover:bg-brand-gold flex items-center justify-center transition-colors">
+                            <i class="fa-brands fa-instagram text-sm"></i>
+                        </a>
+                        <a href="#" aria-label="YouTube" class="w-9 h-9 rounded-full bg-white/10 hover:bg-brand-gold flex items-center justify-center transition-colors">
+                            <i class="fa-brands fa-youtube text-sm"></i>
+                        </a>
+                        <a href="https://wa.me/919559270305" target="_blank" aria-label="WhatsApp" class="w-9 h-9 rounded-full bg-white/10 hover:bg-emerald-500 flex items-center justify-center transition-colors">
+                            <i class="fa-brands fa-whatsapp text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-brand-goldLight transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-brand-goldLight transition-colors">About Us</a></li>
+                        <li><a href="#causes" class="hover:text-brand-goldLight transition-colors">Our Causes</a></li>
+                        <li><a href="#impact" class="hover:text-brand-goldLight transition-colors">Our Impact</a></li>
+                        <li><a href="#volunteer" class="hover:text-brand-goldLight transition-colors">Join as Volunteer</a></li>
+                        <li><a href="#donate" class="hover:text-brand-goldLight transition-colors">Donate Now</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Contact Details -->
+                <div class="lg:col-span-2">
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Contact Us</h4>
+                    <ul class="space-y-3.5 text-sm">
+                        <li class="flex items-start space-x-3">
+                            <i class="fa-solid fa-phone text-brand-gold mt-1"></i>
+                            <a href="tel:+919559270305" class="hover:text-brand-goldLight transition-colors">+91 9559270305</a>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fa-solid fa-envelope text-brand-gold mt-1"></i>
+                            <a href="mailto:trustglowfoundation@gmail.com" class="hover:text-brand-goldLight transition-colors">trustglowfoundation@gmail.com</a>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fa-solid fa-location-dot text-brand-gold mt-1"></i>
+                            <span>Registered Office: Varanasi City, Uttar Pradesh, India</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fa-solid fa-globe text-brand-gold mt-1"></i>
+                            <span>www.trustglowfoundation.org</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 text-center text-xs sm:text-sm text-slate-400">
+                <p>&copy; <span id="year">2026</span> Trust Glow Foundation. All Rights Reserved. | Empowering Lives, Spreading Hope.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CUSTOM FEEDBACK MODAL (No alert() used) -->
+    <div id="feedback-modal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-7 text-center shadow-2xl transform transition-all">
+            <div id="modal-icon-wrapper" class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto mb-5">
+                <i id="modal-icon" class="fa-solid fa-circle-check text-3xl"></i>
+            </div>
+            <h3 id="modal-title" class="font-serif text-2xl font-bold text-brand-teal mb-2">Thank You!</h3>
+            <p id="modal-message" class="text-slate-600 text-sm leading-relaxed mb-6">
+                Your submission has been received.
+            </p>
+            <button id="modal-close-btn" class="w-full py-3 rounded-xl bg-brand-teal hover:bg-brand-tealDark text-white font-semibold transition-colors">
+                Close
+            </button>
+        </div>
+    </div>
+
+    <!-- INTERACTIVE JAVASCRIPT -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Set dynamic copyright year
+            document.getElementById('year').textContent = new Date().getFullYear();
+
+            // 1. Mobile Navigation Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // 2. Animated Impact Counters (Intersection Observer)
+            const counters = document.querySelectorAll('.counter');
+            let animated = false;
+
+            const startCounters = () => {
+                counters.forEach(counter => {
+                    const target = +counter.getAttribute('data-target');
+                    const duration = 2000; // 2 seconds
+                    const stepTime = 20;
+                    const steps = duration / stepTime;
+                    const increment = target / steps;
+                    let current = 0;
+
+                    const timer = setInterval(() => {
+                        current += increment;
+                        if (current >= target) {
+                            counter.textContent = target.toLocaleString('en-IN') + '+';
+                            clearInterval(timer);
+                        } else {
+                            counter.textContent = Math.floor(current).toLocaleString('en-IN');
+                        }
+                    }, stepTime);
+                });
+            };
+
+            const impactSection = document.getElementById('impact');
+            const observer = new IntersectionObserver((entries) => {
+                if (entries[0].isIntersecting && !animated) {
+                    animated = true;
+                    startCounters();
+                }
+            }, { threshold: 0.3 });
+
+            observer.observe(impactSection);
+
+            // 3. Custom Modal Helper
+            const modal = document.getElementById('feedback-modal');
+            const modalTitle = document.getElementById('modal-title');
+            const modalMessage = document.getElementById('modal-message');
+            const modalCloseBtn = document.getElementById('modal-close-btn');
+
+            function showModal(title, message) {
+                modalTitle.textContent = title;
+                modalMessage.textContent = message;
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            }
+
+            modalCloseBtn.addEventListener('click', () => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            });
+
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) {
+                    modal.classList.add('hidden');
+                    modal.classList.remove('flex');
+                }
+            });
+
+            // 4. Volunteer Form Submission
+            const volunteerForm = document.getElementById('volunteer-form');
+            volunteerForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const name = document.getElementById('vol-name').value.trim();
+                const helpArea = document.getElementById('vol-help').value;
+
+                showModal(
+                    'Welcome to the Team!',
+                    `Thank you, ${name}! We have received your request to volunteer for "${helpArea}". Our Varanasi coordinator will contact you shortly on WhatsApp/Phone.`
+                );
+                volunteerForm.reset();
+            });
+
+            // 5. Interactive Donate Section
+            const presetBtns = document.querySelectorAll('.donate-preset');
+            const customAmountInput = document.getElementById('custom-amount');
+            const impactText = document.getElementById('donation-impact-text').querySelector('span');
+            const donateSubmitBtn = document.getElementById('donate-submit-btn');
+
+            const impactDescriptions = {
+                500: '₹500 provides books and stationery for 2 underprivileged children.',
+                1000: '₹1,000 provides nutritious meals for 20 needy individuals.',
+                2500: '₹2,500 supports a family with monthly essential ration kits.',
+                5000: '₹5,000 helps organize a free community health checkup camp.'
+            };
+
+            function updateImpactText(amount) {
+                if (impactDescriptions[amount]) {
+                    impactText.textContent = impactDescriptions[amount];
+                } else if (amount >= 100) {
+                    impactText.textContent = `₹${Number(amount).toLocaleString('en-IN')} will directly support our education and hunger relief drives.`;
+                } else {
+                    impactText.textContent = 'Every small contribution helps spread hope in Varanasi.';
+                }
+            }
+
+            presetBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    presetBtns.forEach(b => {
+                        b.classList.remove('bg-brand-gold', 'border-brand-gold', 'shadow-md');
+                        b.classList.add('bg-white/10', 'border-white/20');
+                    });
+                    btn.classList.remove('bg-white/10', 'border-white/20');
+                    btn.classList.add('bg-brand-gold', 'border-brand-gold', 'shadow-md');
+
+                    const amount = btn.getAttribute('data-amount');
+                    customAmountInput.value = amount;
+                    updateImpactText(amount);
+                });
+            });
+
+            customAmountInput.addEventListener('input', (e) => {
+                presetBtns.forEach(b => {
+                    b.classList.remove('bg-brand-gold', 'border-brand-gold', 'shadow-md');
+                    b.classList.add('bg-white/10', 'border-white/20');
+                });
+                updateImpactText(e.target.value);
+            });
+
+            donateSubmitBtn.addEventListener('click', () => {
+                const amount = parseInt(customAmountInput.value, 10);
+                if (!amount || amount < 100) {
+                    showModal('Invalid Amount', 'Please enter a donation amount of at least ₹100.');
+                    return;
+                }
+                showModal(
+                    'Thank You for Your Generosity!',
+                    `This is a simulated secure checkout for ₹${amount.toLocaleString('en-IN')} to Trust Glow Foundation. For real UPI/Bank donations, please reach out to us at +91 9559270305 or trustglowfoundation@gmail.com.`
+                );
+            });
+        });
+    </script>
+</body>
+</html>
+```
