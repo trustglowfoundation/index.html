@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>दान करें - Donate</title>
+  <style>
+    .ngo-donate-section {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 20px;
+      color: #222;
+      background-color: #f9fafb;
+      border-radius: 12px;
+    }
+    .ngo-donate-header {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+    .ngo-donate-header h2 {
+      font-size: 2rem;
+      color: #1a365d;
+      margin-bottom: 10px;
+    }
+    .ngo-donate-header p {
+      font-size: 1.05rem;
+      color: #555;
+    }
+    .ngo-donate-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+    .ngo-card {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 26px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-top: 4px solid #e67e22;
+    }
+    .ngo-card h3 {
+      font-size: 1.35rem;
+      color: #1a365d;
+      margin-top: 0;
+      margin-bottom: 6px;
+    }
+    .ngo-card .subtitle {
+      font-size: 0.9rem;
+      color: #666;
+      margin-bottom: 16px;
+      font-weight: 600;
+    }
+    .ngo-card ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 24px 0;
+    }
+    .ngo-card ul li {
+      position: relative;
+      padding-left: 22px;
+      margin-bottom: 10px;
+      line-height: 1.5;
+      color: #333;
+    }
+    .ngo-card ul li::before {
+      content: "✔";
+      position: absolute;
+      left: 0;
+      color: #e67e22;
+      font-weight: bold;
+    }
+    .ngo-btn {
+      display: inline-block;
+      text-align: center;
+      background-color: #e67e22;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 1rem;
+      transition: background-color 0.2s ease;
+    }
+    .ngo-btn:hover {
+      background-color: #cf6d17;
+    }
+    .ngo-contact-box {
+      background: #1a365d;
+      color: #ffffff;
+      padding: 28px;
+      border-radius: 10px;
+      text-align: center;
+    }
+    .ngo-contact-box h3 {
+      margin-top: 0;
+      margin-bottom: 16px;
+      font-size: 1.4rem;
+    }
+    .ngo-contact-details p {
+      margin: 8px 0;
+      font-size: 1.05rem;
+      line-height: 1.6;
+    }
+    .ngo-contact-details strong {
+      color: #ffd166;
+    }
+    .ngo-contact-details a {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+<section class="ngo-donate-section">
+  <div class="ngo-donate-header">
+    <h2>दान के प्रकार (Ways to Donate)</h2>
+    <p>आप अपनी सुविधा के अनुसार आर्थिक सहयोग, ज़रूरत की सामग्री या अपना समय देकर हमारे साथ जुड़ सकते हैं।</p>
+  </div>
+
+  <!-- 3 Donation Cards -->
+  <div class="ngo-donate-grid">
+    <!-- Card 1 -->
+    <div class="ngo-card">
+      <div>
+        <h3>आर्थिक सहायता</h3>
+        <div class="subtitle">Financial Donation / Donate Money</div>
+        <ul>
+          <li>एक बार का दान (One-Time Donation)</li>
+          <li>मासिक दान (हर महीने नियमित सहयोग)</li>
+          <li>किसी बच्चे की शिक्षा या साल भर के खर्च की स्पॉन्सरशिप</li>
+          <li>जन्मदिन, सालगिरह या विशेष अवसर पर दान</li>
+        </ul>
+      </div>
+      <a href="#contact-donate" class="ngo-btn">अभी दान करें</a>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="ngo-card">
+      <div>
+        <h3>ज़रूरत की चीज़ें भेजें</h3>
+        <div class="subtitle">In-Kind Donation / Donate Items</div>
+        <ul>
+          <li>भोजन और राशन सामग्री</li>
+          <li>साफ-सुथरे कपड़े और कंबल</li>
+          <li>स्कूल बैग, कॉपी-किताबें और स्टेशनरी</li>
+          <li>दवाइयाँ और स्वच्छता (Hygiene) किट</li>
+        </ul>
+      </div>
+      <a href="https://wa.me/918739071011" target="_blank" rel="noopener" class="ngo-btn">संपर्क करें</a>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="ngo-card">
+      <div>
+        <h3>हमारे साथ जुड़ें</h3>
+        <div class="subtitle">Volunteer With Us (समय और कौशल का दान)</div>
+        <ul>
+          <li>बच्चों को पढ़ाने या इवेंट्स में समय देकर मदद करें</li>
+          <li>अपने प्रोफेशनल स्किल्स (टीचिंग, मेडिकल, टेक) साझा करें</li>
+        </ul>
+      </div>
+      <a href="https://wa.me/918739071011" target="_blank" rel="noopener" class="ngo-btn">वॉलंटियर बनें</a>
+    </div>
+  </div>
+
+  <!-- Contact & Payment Box -->
+  <div id="contact-donate" class="ngo-contact-box">
+    <h3>जुड़ने या दान करने के लिए संपर्क करें</h3>
+    <div class="ngo-contact-details">
+      <p><strong>प्राप्तकर्ता का नाम:</strong> Sandhya Rai</p>
+      <p><strong>फोन / WhatsApp:</strong> <a href="tel:+918739071011">+91 8739071011</a></p>
+      <p><strong>UPI ID:</strong> 8739071011@ptsbi</p>
+      <p><strong>बैंक विवरण:</strong> State Bank of India (खाता अंतिम अंक: 4754)</p>
+      <p><strong>स्थान:</strong> चौखंडी रेलवे स्टेशन के पास, राजा तालाब क्षेत्र, वाराणसी, उत्तर प्रदेश</p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
